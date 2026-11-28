@@ -1,5 +1,5 @@
 // Offline support: the app shell is cached so the wardrobe opens without internet.
-const CACHE = "kleiderschrank-v2";
+const CACHE = "kleiderschrank-v3";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
